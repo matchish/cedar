@@ -56,7 +56,7 @@ permissive-validate = []
 partial-validate = ["cedar-policy-core/partial-validate"]
 protobufs = ["dep:nonempty", "dep:prost", "dep:prost-build"]
 wasm = ["tsify", "wasm-bindgen"]
-tolerant-ast = ["cedar-policy-core/tolerant-ast", "cedar-policy-formatter/tolerant-ast"]
+tolerant-ast = ["cedar-policy-core/tolerant-ast"]
 extended-schema = ["cedar-policy-core/extended-schema"]
 # Not exactly experimental but rather a feature for supporting deprecated
 # parsing behavior. API is stable, but hopefully will be removed in a future
